@@ -1,0 +1,16 @@
+[
+  {
+    "id": "meeting-brief",
+    "version": "1.0.0",
+    "name": {
+      "vi": "Tóm tắt cuộc họp",
+      "en": "Meeting brief"
+    },
+    "description": {
+      "vi": "Tổng hợp quyết định, người phụ trách và việc cần làm từ nội dung cuộc họp.",
+      "en": "Extract decisions, owners and follow-up actions from meeting notes."
+    },
+    "requiresMcp": [],
+    "sha256": "ec254d0a1e87a1e1530ffa4152a3a3d837bb6f36081586e5d52a1910fa42e4f5"
+  }
+]

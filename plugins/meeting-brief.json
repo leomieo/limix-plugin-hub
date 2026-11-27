@@ -1,0 +1,14 @@
+{
+  "id": "meeting-brief",
+  "version": "1.0.0",
+  "name": {
+    "vi": "Tóm tắt cuộc họp",
+    "en": "Meeting brief"
+  },
+  "description": {
+    "vi": "Tổng hợp quyết định, người phụ trách và việc cần làm từ nội dung cuộc họp.",
+    "en": "Extract decisions, owners and follow-up actions from meeting notes."
+  },
+  "requiresMcp": [],
+  "instructions": "When asked to summarize meeting notes, use only the supplied material. Separate confirmed decisions from proposals. List actions with owners and deadlines when available. Mark missing information explicitly. Reply in the user's language."
+}
