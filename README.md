@@ -8,9 +8,9 @@ Kho plugin cho Limix Bot. Mỗi tệp trong `plugins/` mô tả một quy trình
 
 1. Sao chép mẫu thành `plugins/<id>.json`. Dùng mã riêng cho từng plugin.
 2. Khai báo các máy chủ MCP cần có trong `requiresMcp`. Limix chỉ dùng những kết nối đã được cấp cho bot trong lượt chat.
-3. Khi thay đổi gói, tăng phiên bản. Chạy `node scripts/catalog.mjs` rồi đưa cả gói và `catalog.json` lên nhánh main.
+3. Khi thay đổi gói, tăng phiên bản. Đưa tệp JSON lên nhánh main. GitHub Actions tự cập nhật danh mục. Bạn cũng có thể chạy `node scripts/catalog.mjs` để kiểm tra trước.
 4. Trong Limix Bot, mở **Ứng dụng → Kho Plugin → Đồng bộ**. Xem quyền, tải gói rồi bật cho bot hoặc nhóm.
 
 ## English
 
-Each JSON package contributes a workflow in English with localized names and descriptions. Copy the [sample](plugins/meeting-brief.json) into `plugins/<id>.json`. List required preauthorized MCP servers in `requiresMcp`, bump the version on edits, run `node scripts/catalog.mjs`, then publish the package and catalog together on main. In Limix Bot, open **Apps → Plugin library → Sync**, review permissions, install and enable for a bot or team. Packages contain instructions and support no executable installation hooks.
+Each JSON package contributes a workflow in English with localized names and descriptions. Copy the [sample](plugins/meeting-brief.json) into `plugins/<id>.json`. List required preauthorized MCP servers in `requiresMcp`, bump the version on edits, then publish the package on main. GitHub Actions refreshes the catalog automatically. Run `node scripts/catalog.mjs` for local validation. In Limix Bot, open **Apps → Plugin library → Sync**, review permissions, install and enable for a bot or team. Packages contain instructions and support no executable installation hooks.

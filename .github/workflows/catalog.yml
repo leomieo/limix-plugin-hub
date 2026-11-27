@@ -1,0 +1,25 @@
+name: Refresh plugin catalog
+on:
+  push:
+    branches: [main]
+    paths: ["plugins/*.json", "scripts/catalog.mjs", ".github/workflows/catalog.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: plugin-catalog
+  cancel-in-progress: false
+jobs:
+  catalog:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node scripts/catalog.mjs
+      - name: Publish catalog
+        run: |
+          git add catalog.json
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Refresh Limix Bot plugin catalog"
+          git push origin HEAD:main
