@@ -1,5 +1,21 @@
 [
   {
+    "id": "github-release-brief",
+    "version": "1.0.0",
+    "name": {
+      "en": "GitHub release brief",
+      "vi": "Tổng hợp bản phát hành GitHub"
+    },
+    "description": {
+      "en": "Summarize published releases using the bot’s GitHub MCP connection.",
+      "vi": "Tổng hợp các bản phát hành từ kết nối GitHub MCP đã cấp cho bot."
+    },
+    "requiresMcp": [
+      "github"
+    ],
+    "sha256": "f4bf904369916e4457e327e330c22fd6aa122a6834a2f02ab08d7ef21a0b8871"
+  },
+  {
     "id": "meeting-brief",
     "version": "1.0.0",
     "name": {

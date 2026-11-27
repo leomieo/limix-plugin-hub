@@ -1,0 +1,16 @@
+{
+  "id": "github-release-brief",
+  "version": "1.0.0",
+  "name": {
+    "en": "GitHub release brief",
+    "vi": "Tổng hợp bản phát hành GitHub"
+  },
+  "description": {
+    "en": "Summarize published releases using the bot’s GitHub MCP connection.",
+    "vi": "Tổng hợp các bản phát hành từ kết nối GitHub MCP đã cấp cho bot."
+  },
+  "requiresMcp": [
+    "github"
+  ],
+  "instructions": "When the user requests a release brief, ask for the repository if it is missing. Use the connected github MCP server's read-only release listing or latest release tool. Cite release links and distinguish published releases from prereleases. If a read tool is unavailable, explain the missing capability. Do not publish, edit, comment, or change the repository. Reply in the user's language."
+}
