@@ -16,6 +16,20 @@
     "sha256": "f4bf904369916e4457e327e330c22fd6aa122a6834a2f02ab08d7ef21a0b8871"
   },
   {
+    "id": "limix-ai-decision-engine",
+    "version": "1.0.0",
+    "name": {
+      "vi": "Trợ lý quyết định Limix",
+      "en": "Limix AI Decision Engine"
+    },
+    "description": {
+      "vi": "Dùng công cụ quyết định đã cấu hình để phân loại yêu cầu, xếp hạng phương án và chọn bước xử lý. Tôn trọng quyền của bot và mô hình người dùng đã chọn.",
+      "en": "Use the configured decision helper to classify requests, rank eligible options and recommend the next step within the bot’s permissions."
+    },
+    "requiresMcp": [],
+    "sha256": "8214ee57f3c9fd04fce288d8fa051d35d3d98eb38b66a794d7435bec08e65b40"
+  },
+  {
     "id": "meeting-brief",
     "version": "1.0.0",
     "name": {
